@@ -40,7 +40,7 @@ This project is a simple, responsive profile card with social links. It demonstr
 
 ## Links
 
-- [Live Site](#) <!-- Add your live site URL here -->
+- [Live Site](#) https://social-link-profile-page-nine.vercel.app/
 - [Frontend Mentor Solution](#) http://127.0.0.1:5500/index.html
 
 ## How to Use
